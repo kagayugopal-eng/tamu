@@ -2,54 +2,75 @@
 <html lang="ja"><head><meta charset="utf-8"><title>未来会議 議事録</title>
 <style>
 @page{size:A4;margin:0}
-body{margin:0;padding:40px 44px;color:#5a4a55;font-family:IPAGothic,"Noto Sans CJK JP",sans-serif;font-size:13px;line-height:1.7}
-.hero{background:linear-gradient(135deg,#fbe6e2,#e6f2ec);border-radius:14px;padding:22px 26px;margin-bottom:20px}
-.tag{display:inline-block;background:#fff;color:#e08a7c;font-weight:700;font-size:11px;padding:3px 14px;border-radius:99px}
-h1{font-size:25px;margin:10px 0 4px}
-.by{color:#8a7b85;font-size:11px;margin-top:6px}
-h2{font-size:15px;border-left:5px solid #f1b3a8;padding-left:10px;margin:20px 0 10px}
-ul{margin:0;padding-left:18px}li{margin-bottom:4px}li::marker{color:#e9988b}
-table{width:100%;border-collapse:separate;border-spacing:0 3px}
-th{background:#e6f2ec;color:#5f8a76;text-align:left;width:22%;padding:9px 12px;border-radius:6px 0 0 6px;vertical-align:top}
-td{background:#f7faf8;padding:9px 12px;border-radius:0 6px 6px 0}
-.card{border-radius:10px;padding:12px 16px;margin-bottom:10px}
-.c1{background:#fbe9e6}.c2{background:#e8eef8}.c3{background:#fff5ec;border:1px solid #f4dcc4}
-.card b{display:block;margin-bottom:4px}
-.blank{color:#a89aa3}
+*{box-sizing:border-box}
+body{margin:0;color:#2f3a4a;font-family:IPAGothic,"Noto Sans CJK JP",sans-serif;font-size:12.5px;line-height:1.7;width:210mm;height:297mm;position:relative;overflow:hidden}
+.top{background:linear-gradient(120deg,#1f3a5f,#2f6f8f 60%,#3fa796);color:#fff;padding:30px 40px 26px}
+.top .eyebrow{font-size:11px;letter-spacing:.25em;opacity:.85}
+.top h1{margin:6px 0 4px;font-size:30px;letter-spacing:.05em}
+.top .meta{display:flex;gap:26px;margin-top:12px;font-size:12px}
+.top .meta span b{opacity:.75;font-weight:400;margin-right:6px}
+.body{padding:22px 40px}
+.sec{font-size:14px;font-weight:700;color:#1f3a5f;margin:18px 0 10px;display:flex;align-items:center;gap:8px}
+.sec i{display:inline-block;width:6px;height:18px;background:#3fa796;border-radius:3px}
+.sum{background:#eef5f8;border-radius:10px;padding:12px 16px}
+.sum li{margin:2px 0}
+ul{margin:0;padding-left:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{border-radius:12px;padding:14px 16px;border:1px solid #dbe4ea;border-top:5px solid #3fa796;background:#fff}
+.card.b{border-top-color:#e39a5b}
+.card .no{font-size:10.5px;color:#7a8a99;letter-spacing:.15em}
+.card h3{margin:2px 0 2px;font-size:15px;color:#1f3a5f}
+.card .who{font-size:11px;color:#6b7c8c;margin-bottom:8px}
+.card dt{font-weight:700;color:#2f6f8f;font-size:11px;margin-top:7px}
+.card dd{margin:0}
+.card.b dt{color:#c27a3a}
+.box{border:1.5px dashed #b8c6d1;border-radius:10px;padding:10px 14px;color:#8a98a6;min-height:52px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.two .lbl{font-weight:700;color:#1f3a5f;margin-bottom:4px}
+.foot{position:absolute;bottom:0;left:0;right:0;padding:10px 40px;font-size:10px;color:#8a98a6;border-top:1px solid #e3e9ee;display:flex;justify-content:space-between}
 </style></head><body>
-<div class="hero"><span class="tag">議事録</span>
-<h1>未来会議</h1>
-<div class="by">開催日：2026年12月1日　／　株式会社Gopal</div></div>
+<div class="top">
+ <div class="eyebrow">MEETING MINUTES</div>
+ <h1>未来会議 議事録</h1>
+ <div class="meta"><span><b>日時</b>2026年12月1日</span><span><b>参加者</b>毛利、長谷川 ほか</span><span><b>議題</b>各自の案の共有</span></div>
+</div>
+<div class="body">
+ <div class="sec"><i></i>今日のまとめ</div>
+ <div class="sum"><ul>
+  <li>毛利さんから、<b>社内広報誌で「防災・健康」を特集する案</b>が出された。</li>
+  <li>長谷川さんから、<b>拠点を身近に感じる「拠点リフレッシュ休暇」の案</b>が出された。</li>
+ </ul></div>
 
-<h2>1. 会議概要</h2>
-<table>
-<tr><th>日時</th><td>2026年12月1日　<span class="blank">（時刻：　　）</span></td></tr>
-<tr><th>参加者</th><td>毛利、長谷川 萌　<span class="blank">（ほか：　　）</span></td></tr>
-<tr><th>議題</th><td>未来会議　各自の提案共有（2件）</td></tr>
-<tr><th>記録者</th><td class="blank">（　　）</td></tr>
-</table>
+ <div class="sec"><i></i>共有された案</div>
+ <div class="grid">
+  <div class="card">
+   <div class="no">PROPOSAL 01</div>
+   <h3>防災・健康特集</h3><div class="who">提案者：毛利</div>
+   <dl>
+    <dt>背景</dt><dd>ふくりこ・安全衛生委員会・イージスなど、防災と健康管理を会社として推進中。自然災害の多い各地で物流を支える当社にとって、事業停止や従業員の安全確保は経営に直結するリスク。</dd>
+    <dt>内容</dt><dd>社内広報誌（年4回）のうち1〜2回に特集ページを設ける。<ul><li>社内の取り組み紹介</li><li>防災・健康の知識（備蓄・データ保管など）</li><li>他社事例・インタビュー</li></ul></dd>
+    <dt>体制</dt><dd>福利厚生チームが記事制作、PRチームが挿入・発行。PRチームに業務が偏らないよう分担。</dd>
+    <dt>期待効果</dt><dd>取り組みが広く伝わり、防災・健康意識が定着する。</dd>
+   </dl>
+  </div>
+  <div class="card b">
+   <div class="no">PROPOSAL 02</div>
+   <h3>拠点リフレッシュ休暇</h3><div class="who">提案者：長谷川 萌</div>
+   <dl>
+    <dt>背景</dt><dd>各地に拠点があるのに、ほかの拠点を知る機会が少ない。</dd>
+    <dt>想い</dt><dd>拠点のある土地に目を向けるきっかけになる、リフレッシュ休暇があったら面白い。</dd>
+    <dt>内容</dt><dd>旅行でも、名物を楽しむでも、使い方は自由。ゆるく拠点を感じられるものにしたい。</dd>
+   </dl>
+  </div>
+ </div>
 
-<h2>2. 提案内容</h2>
-<div class="card c1"><b>提案①　毛利：「防災」と「健康」― 社内広報誌 × 防災・健康特集</b>
-<ul>
-<li>背景：労務チームの『ふくりこ』『安全衛生委員会』、社内で進行中の『イージス』など、会社として防災・健康管理を推進している。自然災害の多い各地で物流を支える当社にとって、事業停止や従業員の安全確保は経営に直結するリスク。</li>
-<li>目的：防災・健康に関する会社の活動を、社内広報誌を通じて後押しする。</li>
-<li>内容：PRチームが計画中の社内広報誌（四半期ごと・年4回）のうち1〜2回に「防災・健康特集ページ」を設ける。社内の取り組み紹介／防災・健康の知識（身の守り方、データ保管、備蓄など）／他社事例・インタビュー。</li>
-<li>体制：福利厚生チームが取材・構成などの記事制作、PRチームが広報誌への挿入・発行。PRチームに業務が偏らないよう役割分担する。</li>
-<li>期待効果：取り組みが従業員に広く伝わる。繰り返し発信により防災・健康意識が定着する。</li>
-</ul></div>
-<div class="card c2"><b>提案②　長谷川 萌：「拠点リフレッシュ休暇」</b>
-<ul>
-<li>背景：各地に拠点があるのに、ほかの拠点を知る機会が少ない。拠点のある土地に目を向けるきっかけになるリフレッシュ休暇があれば面白いと考えた。</li>
-<li>内容：旅行でも名物を楽しむでも使い方は自由とし、ゆるく拠点を感じられる休暇にしたい。</li>
-</ul></div>
+ <div class="sec"><i></i>議論・意見</div>
+ <div class="box">（出た意見・質問・懸念点を記入）</div>
 
-<h2>3. 議論・意見</h2>
-<div class="card c3 blank">（出た意見・質問・懸念点などを記入）</div>
-
-<h2>4. 決定事項・ネクストアクション</h2>
-<table>
-<tr><th>決定事項</th><td class="blank">（　　）</td></tr>
-<tr><th>ネクストアクション</th><td class="blank">（内容／担当／期限）</td></tr>
-</table>
+ <div class="two">
+  <div><div class="sec"><i></i>決定事項</div><div class="box">（記入）</div></div>
+  <div><div class="sec"><i></i>ネクストアクション</div><div class="box">（内容／担当／期限）</div></div>
+ </div>
+</div>
+<div class="foot"><span>株式会社Gopal　未来会議</span><span>記録：（　　　）</span></div>
 </body></html>
