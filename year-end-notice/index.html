@@ -3,54 +3,65 @@
 <style>
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
-body{margin:0;font-family:"IPAPGothic","IPA Pゴシック","Noto Sans CJK JP",sans-serif;color:#2b2b2b;font-size:12.5px;line-height:1.75}
-.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:#fffdf8;padding:0 18mm}
-.band{position:absolute;left:0;right:0;top:0;height:46mm;background:linear-gradient(135deg,#14284b,#1f3d6e);}
-.band:after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:6px;background:repeating-linear-gradient(90deg,#c9a24b 0 14px,#b3202a 14px 28px)}
-.snow{position:absolute;color:#fff;opacity:.55}
-.head{position:relative;z-index:2;padding-top:12mm;text-align:center;color:#fff}
-.head .en{letter-spacing:.35em;font-size:9px;color:#e6c777}
-.head h1{margin:4px 0 0;font-size:22px;letter-spacing:.08em;font-weight:bold}
-.head .orn{color:#e6c777;font-size:13px;letter-spacing:.6em;margin-top:2px}
-.body{position:absolute;top:56mm;left:18mm;right:18mm}
+:root{--g:linear-gradient(90deg,#00a1da,#0370bf 35%,#7a4fe0 70%,#ff2ae6);--ink:#3a3a3a;--navy:#17306b;--mag:#d61fc0;--blue:#0370bf}
+body{margin:0;font-family:"IPAPGothic","IPA Pゴシック","Noto Sans CJK JP",sans-serif;color:var(--ink);font-size:12.5px;line-height:1.75}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:#fff;padding:0 18mm}
+.topbar{position:absolute;left:0;right:0;top:0;height:5mm;background:var(--g)}
+.hero{position:absolute;left:0;right:0;top:5mm;height:50mm;background:linear-gradient(180deg,#eef7fd 0%,#fdf1fc 100%);border-bottom:1px solid #e6e1f3;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--g)}
+.logo{position:absolute;left:18mm;top:5mm;height:15mm;background:#fff;border-radius:6px;padding:1mm 2mm}
+.hero .ttl{position:absolute;left:0;right:0;top:24mm;text-align:center}
+.ttl .en{letter-spacing:.35em;font-size:9px;color:var(--mag);font-weight:bold}
+.ttl h1{margin:2px 0 0;font-size:22px;letter-spacing:.06em;color:var(--navy)}
+.ttl h1 em{font-style:normal;color:#c21fb0}
+.fl{position:absolute;font-weight:bold;color:#37a6e0}.fl.m{color:#e85bd8}
+.gold{position:absolute;color:#d9a82e}
+.nye{position:absolute;right:18mm;top:6mm;text-align:right;font-size:10px;color:var(--navy);letter-spacing:.2em;font-weight:bold}
+.nye b{display:block;font-size:20px;letter-spacing:.08em;color:#0370bf}
+.body{position:absolute;top:63mm;left:18mm;right:18mm}
 .greet p{margin:0}
-h2{margin:16px 0 6px;font-size:13.5px;color:#14284b;border-left:5px solid #b3202a;padding-left:8px;background:linear-gradient(90deg,#f6efdc,transparent)}
-.card{display:flex;gap:10px;margin:6px 0}
-.box{flex:1;border:1.5px solid #c9a24b;border-radius:8px;background:#fff;padding:8px 12px;position:relative}
-.box .lb{font-size:10.5px;color:#fff;background:#b3202a;display:inline-block;padding:0 9px;border-radius:10px;margin-bottom:3px}
-.box.b2 .lb{background:#14284b}
-.box .d{font-size:14px;font-weight:bold;color:#14284b}
-.box .d small{font-size:11px;font-weight:normal;color:#444}
-.reopen{margin:8px 0 0;padding:8px 12px;background:#14284b;color:#fff;border-radius:8px;text-align:center;font-size:14px;font-weight:bold}
-.reopen span{color:#e6c777}
+h2{margin:15px 0 6px;font-size:13.5px;color:var(--navy);padding-left:10px;position:relative}
+h2:before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:4px;border-radius:2px;background:linear-gradient(180deg,#00a1da,#ff2ae6)}
+.card{margin:6px 0;border-radius:9px;padding:1.5px;background:var(--g)}
+.card .in{background:#fff;border-radius:8px;padding:7px 12px}
+.lb{font-size:10.5px;color:#fff;display:inline-block;padding:0 10px;border-radius:10px;margin-bottom:2px;background:var(--blue)}
+.card.c2 .lb{background:var(--mag)}
+.d{font-size:14px;font-weight:bold;color:var(--navy)}
+.d small{font-size:11px;font-weight:normal;color:#555}
+.reopen{margin:9px 0 0;padding:9px 12px;background:var(--g);color:#fff;border-radius:9px;text-align:center;font-size:14.5px;font-weight:bold;letter-spacing:.03em}
+.reopen span{color:#fff6c2}
 p.s{margin:6px 0 0}
-a{color:#1a4fa3}
-.close{margin-top:16px}
-.sign{position:absolute;right:18mm;bottom:24mm;text-align:left;border-top:2px solid #c9a24b;padding-top:6px;min-width:52mm}
-.foot{position:absolute;left:0;right:0;bottom:0;height:12mm;background:linear-gradient(135deg,#14284b,#1f3d6e)}
-.foot:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:repeating-linear-gradient(90deg,#c9a24b 0 14px,#b3202a 14px 28px)}
-.foot div{text-align:center;color:#e6c777;font-size:10px;letter-spacing:.3em;padding-top:5mm}
-.deco{position:absolute;right:14mm;top:34mm;font-size:30px;opacity:.12;color:#b3202a}
+a{color:var(--blue)}
+.close{margin-top:15px}
+.sign{position:absolute;right:18mm;bottom:25mm;text-align:left;padding-top:6px;min-width:52mm;border-top:2px solid transparent;border-image:var(--g) 1}
+.foot{position:absolute;left:0;right:0;bottom:0;height:14mm;background:linear-gradient(90deg,#eef7fd,#fdf1fc);border-top:2px solid transparent;border-image:var(--g) 1}
+.foot div{text-align:center;font-size:10px;letter-spacing:.3em;padding-top:4.5mm;color:var(--navy);font-weight:bold}
 </style></head><body>
 <div class="page">
- <div class="band">
-  <span class="snow" style="left:20mm;top:6mm;font-size:14px">❄</span>
-  <span class="snow" style="left:48mm;top:28mm;font-size:9px">✦</span>
-  <span class="snow" style="left:150mm;top:8mm;font-size:11px">✦</span>
-  <span class="snow" style="right:20mm;top:26mm;font-size:16px">❄</span>
-  <span class="snow" style="left:88mm;top:5mm;font-size:8px">✦</span>
-  <div class="head"><div class="en">YEAR-END &amp; NEW YEAR NOTICE</div><h1>年末年始のスケジュールについてのご案内</h1><div class="orn">✦ ❄ ✦</div></div>
+ <div class="topbar"></div>
+ <div class="hero">
+  <span class="fl" style="left:62mm;top:6mm;font-size:22px">❄</span>
+  <span class="fl m" style="left:95mm;top:14mm;font-size:12px">❄</span>
+  <span class="fl" style="left:128mm;top:4mm;font-size:16px">❄</span>
+  <span class="fl m" style="left:176mm;top:30mm;font-size:24px">❄</span>
+  <span class="fl" style="left:8mm;top:34mm;font-size:18px">❄</span>
+  <span class="gold" style="left:48mm;top:30mm;font-size:12px">✦</span>
+  <span class="gold" style="left:150mm;top:14mm;font-size:10px">✦</span>
+  <span class="gold" style="left:190mm;top:8mm;font-size:14px">✦</span>
+  <span class="gold" style="left:30mm;top:22mm;font-size:8px">✦</span>
+  <span class="gold" style="left:110mm;top:36mm;font-size:9px">✦</span>
+  <img class="logo" src="logo.png" alt="Gopal">
+  <div class="nye">2026 → 2027<b>Happy New Year</b></div>
+  <div class="ttl"><div class="en">YEAR-END &amp; NEW YEAR NOTICE</div><h1>年末年始の<em>スケジュール</em>についてのご案内</h1></div>
  </div>
  <div class="body">
   <div class="greet">
    <p>関係各位</p><p style="margin-top:8px">平素よりお世話になっております。<br>年末年始に伴う弊社の営業スケジュールにつきまして下記の通りご案内申し上げます。<br>休業期間中は通常通りの対応が難しい場合がございますが、何卒ご理解賜りますようお願い申し上げます。</p>
   </div>
   <h2>年末年始の休業期間</h2>
-  <div class="card">
-   <div class="box"><span class="lb">ドライバー登録申請</span><div class="d">2026年12月27日<small>(日曜日)</small>15時 〜 2027年1月3日<small>(日曜日)</small></div></div>
+  <div class="card"><div class="in"><span class="lb">ドライバー登録申請</span><div class="d">2026年12月27日<small>(日曜日)</small>15時 〜 2027年1月3日<small>(日曜日)</small></div></div>
   </div>
-  <div class="card">
-   <div class="box b2"><span class="lb">その他お問合せ</span><div class="d">2026年12月29日<small>(火曜日)</small>12時 〜 2027年1月3日<small>(日曜日)</small></div></div>
+  <div class="card c2"><div class="in"><span class="lb">その他お問合せ</span><div class="d">2026年12月29日<small>(火曜日)</small>12時 〜 2027年1月3日<small>(日曜日)</small></div></div>
   </div>
   <div class="reopen">1月4日<span>(月曜日)</span>より通常業務を再開いたします</div>
   <p class="s">休業期間中のお問い合わせにつきましては、1月4日以降、順次対応させていただきます。<br>なお、緊急のご連絡につきましては、各センター管理者まで直接ご連絡をお願いいたします。</p>
@@ -62,7 +73,6 @@ a{color:#1a4fa3}
   
  </div>
  <div class="sign">株式会社 Gopal<br>登録チーム<br>明石、大八木、加賀谷</div>
- <div class="deco">❄</div>
- <div class="foot"><div>✦ HAPPY NEW YEAR 2027 ✦</div></div>
+ <div class="foot"><div>✦ 本年もありがとうございました　良いお年を ✦</div></div>
 </div>
 </body></html>
